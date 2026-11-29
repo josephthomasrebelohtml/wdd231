@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <style>
+        .card-container {
+            width: 320px;
+            height: 180px;
+            position: relative;
+            margin: 40px auto;
+        }
+
+        .card {
+            position: absolute;
+            inset: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 12px;
+            color: white;
+            font-size: 24px;
+            opacity: 0;
+            transition: opacity 0.8s ease;
+        }
+
+        .card.active {
+            opacity: 1;
+        }
+
+        .card:nth-child(1) {
+            background: #2563eb;
+        }
+
+        .card:nth-child(2) {
+            background: #16a34a;
+        }
+
+        .card:nth-child(3) {
+            background: #9333ea;
+        }
+    </style>
+</head>
+
+<body>
+
+    <section class="card-container">
+        <div class="card active">Card One</div>
+        <div class="card">Card Two</div>
+        <div class="card">Card Three</div>
+    </section>
+
+    <script>
+        const cards = document.querySelectorAll(".card");
+        let current = 0;
+
+        setInterval(() => {
+            cards[current].classList.remove("active");
+
+            current = (current + 1) % cards.length;
+
+            cards[current].classList.add("active");
+        }, 5000);
+    </script>
+
+</body>
+
+</html>

@@ -151,7 +151,6 @@ main {
     height: 550px;
     border-radius: 10px;
     justify-content: space-between;
-    width: 90vw;
 }
 
 .business-info {
@@ -180,7 +179,7 @@ main {
     text-decoration: none;
     color: #fff;
     border-radius: 10px;
-    font-size: 4vw;
+    font-size: 0.8rem;
 }
 
 .business-contact a:hover {
