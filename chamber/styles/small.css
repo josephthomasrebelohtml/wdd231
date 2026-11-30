@@ -655,7 +655,7 @@ margin-top: 20px;
 #discover-cards img{
     width: 100%;
     border-radius: 2px;
-    aspect-ratio: 3 / 2;
+    aspect-ratio: 4 / 3;
     object-fit: cover;
 }
 #discover-cards p{

@@ -12,6 +12,7 @@
 
     #discover-cards img{
         width: 300px;
+        aspect-ratio: 3 / 2;
     }
     
     #discover-cards img:hover{
