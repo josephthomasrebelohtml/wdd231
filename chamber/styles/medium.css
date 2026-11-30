@@ -1,3 +1,27 @@
-@media (min-width: 608px){
+@media (min-width: 641px){
+
+    #discover-cards section {
+            grid-template-areas:
+                "name ."
+                "photo description"
+                "photo ."
+                "photo location"
+                "photo ."
+                "button button"
+        }
+
+    #discover-cards img{
+        width: 300px;
+    }
+    
+    #discover-cards img:hover{
+        box-shadow: 1px 1px 5px #333;
+    }
+
+    #discover-cards p, #discover-cards address{
+        margin-left: 20px;
+    }
+
+    
     
 }

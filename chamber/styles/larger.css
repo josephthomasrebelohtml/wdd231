@@ -1,4 +1,4 @@
-@media (min-width: 1024px) {
+@media (min-width: 1025px) {
 
     header span {
         font-size: 2rem;
@@ -115,5 +115,12 @@
 
     .thank-you-info {
         margin-bottom: 50px;
+    }
+
+    /* Discover Page */
+
+    #discover-cards{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
     }
 }

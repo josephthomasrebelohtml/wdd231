@@ -619,5 +619,68 @@ margin-top: 20px;
 }
 
 
+/* Discover Page */
+#discover-welcome{
+    text-align: center;
+    font-size: 1.2rem;
+    margin: 14px 0;
+}
+
+
+#discover-cards section{
+    border: 1px solid #999;
+    margin: 10px 5px;
+    background-color: #eee;
+    border-radius: 5px;
+    overflow: hidden;
+    grid-template-areas: 
+    "name"
+    "photo"
+    "description"
+    "location"
+    "button";
+    display: grid;
+}
+
+#discover-cards figure{
+    grid-area: photo;
+}
+#discover-cards h2{
+    grid-area: name;
+    font-size: 1.25rem;
+    text-align: center;
+    margin-bottom: 8px;
+}
+
+#discover-cards img{
+    width: 100%;
+    border-radius: 2px;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+}
+#discover-cards p{
+    grid-area: description;
+    margin: 10px;
+}
+#discover-cards address{
+    grid-area: location;
+    margin: 10px;
+    font-weight: 500;
+}
+#discover-cards button{
+    grid-area: button;
+    margin: 10px;
+    padding: 4px;
+    border-radius: 5px;
+    border: none;
+    background-color: var(--background-color);
+    color: var(--text-color);
+}
+
+#discover-cards button:hover{
+    cursor: pointer;
+    font-weight: 800;
+}
+
 
 
