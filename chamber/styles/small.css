@@ -268,7 +268,7 @@ footer img:hover {
 
 /* Main */
 
-#index-main h1 {
+#index-main h1, .discover-h1{
     text-align: center;
 }
 
