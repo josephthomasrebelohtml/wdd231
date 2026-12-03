@@ -1,0 +1,111 @@
+{
+    "foods": [
+        {
+            "name": "feijoada",
+            "ingredients": "beans, beef or pork, herbs and spices.",
+            "state": "rio de janeiro",
+            "image": "feijoada.webp",
+            "type": "savoury"
+        },
+        {
+            "name": "pudim",
+            "ingredients": "sweetened condensed milk, eggs and a caramel sauce.",
+            "state": "portuguese influence",
+            "image": "pudim.webp",
+            "type": "sweet"
+        },
+        {
+            "name": "strogonoff",
+            "ingredients": "beef or chicken, heavy cream, mushrooms, ketchup, mustard; topped with potato sticks.",
+            "state": "russian influence",
+            "image": "strogonoff.webp",
+            "type": "savoury"
+        },
+        {
+            "name": "coxinha",
+            "ingredients": "chicken, cheese, ground beef or hot-dogs in a soft fried dough.",
+            "state": "são paulo",
+            "image": "coxinha.webp",
+            "type": "savoury"
+        },
+        {
+            "name": "passion fruit mousse",
+            "ingredients": "passion fruit, sweetened condensed milk and heavy cream.",
+            "state": "french influence",
+            "image": "maracuja.webp",
+            "type": "sweet"
+        },
+        {
+            "name": "brazilian barbecue",
+            "ingredients": "fatty beef, chicken or pork, with seasonings.",
+            "state": "rio grande do sul",
+            "image": "churrasco.webp",
+            "type": "savoury"
+        },
+        {
+            "name": "brazilian chicken pie",
+            "ingredients": "chicken, corn, cream cheese and a buttery crust.",
+            "state": "goiás",
+            "image": "empadao.webp",
+            "type": "savoury"
+        },
+        {
+            "name": "açaí bowl",
+            "ingredients": "sweetened açaí, fruits, powdered milk or whatever toppings.",
+            "state": "pará",
+            "image": "acai.webp",
+            "type": "sweet"
+        }
+    ],
+    "places": [
+        {
+            "name": "iguazu falls",
+            "state": "paraná",
+            "locationDescription": "One of the most beautiful waterfalls in the world! On the border between Brazil and Argentina, this natural masterpiece houses more than 200 individual waterfalls and colorful wildlife.",
+            "image": "iguazu.webp",
+            "locationType": "outdoors"
+        },
+        {
+            "name": "metropolitan cathedral",
+            "state": "são paulo",
+            "locationDescription": "An important historical and religious landmark in Brazil, this massive cathedral in the state of Saint Paul has been on the same land since the 1500s. With many elaborate windows, detailed stone sculptures and a gigantic dome, it stands out even in this big city.",
+            "image": "se-cathedral.webp",
+            "locationType": "indoors"
+        },
+        {
+            "name": "christ the redeemer",
+            "state": "rio de janeiro",
+            "locationDescription": "Overlooking the city, this beautiful statue of Jesus Christ stands over 30 meters tall and is visited by thousands of tourists each year to admire one of the Seven Wonders of the World.",
+            "image": "cristo.webp",
+            "locationType": "outdoors"
+        },
+        {
+            "name": "maranhão sand dunes",
+            "state": "maranhão",
+            "locationDescription": "Located along the northern coast of Brazil, this extraordinary natural wonder has the nickname of “Maranhão Bedsheets” due to the shape that form from the sand and the small lakes inside it.",
+            "image": "dunes.webp",
+            "locationType": "outdoors"
+        },
+        {
+            "name": "aquario",
+            "state": "rio de janeiro",
+            "locationDescription": "This huge aquarium houses many environments for each type of sea life it houses. Expect to see sharks, colorful fish, rays, sea horses and many tropical species unique to the waters of Brazil.",
+            "image": "aquario.webp",
+            "locationType": "indoors"
+        },
+        {
+            "name": "praia central (central beach)",
+            "state": "santa catarina",
+            "locationDescription": "Located right next to many skyscrapers in the “Dubai” of Brazil, this beach sees visitors from all over the world curious to know what the beaches are like in one of the richest cities in the country. More than 5 kilometers long, it has become so popular that it's even been artificially extended by the government.",
+            "image": "balneario.webp",
+            "locationType": "outdoors"
+        },
+        {
+            "name": "cathedral of brasília",
+            "state": "brasília.",
+            "locationDescription": "Different from many traditional cathedrals, this circular architectural achievement, just like the city it resides in, is less than a century old, being built close to the construction of Brasilia, the current capital of the country. It's beautiful interior will leave anyone in a trance for several minutes.",
+            "image": "brasilia.webp",
+            "locationType": "indoors"
+        }
+    ]
+}
