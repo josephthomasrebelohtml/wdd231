@@ -38,12 +38,13 @@
         margin: 0 auto;
     }
 
-    main img{
+    .index-hero{
         display: block;
         width: 70%;
-        margin: 0 auto;
-        border-radius: 20px;
-        box-shadow: 1px 1px 5px #333;
+    }
+
+    .index-call{
+        width: 80%;
     }
 
 
