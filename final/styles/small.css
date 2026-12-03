@@ -25,6 +25,13 @@ img {
     font-family: var(--roboto-font);
 }
 
+.margin-top{
+    margin-top: 20px;
+}
+
+.text-center{
+    text-align: center;
+}
 /* Header */
 
 header {
@@ -57,10 +64,6 @@ header {
 
 .navigation li {
     padding: 20px;
-}
-
-.hamburger {
-    display: none;
 }
 
 .current {
@@ -107,7 +110,7 @@ h1 {
 
 .index-hero {
     display: block;
-    width: 90%;
+    max-width: 90%;
     height: auto;
     margin: 0 auto;
     border-radius: 20px;
@@ -134,7 +137,7 @@ h1 {
     text-align: center;
     display: grid;
     gap: 20px;
-    height: 480px;
+    height: 520px;
 }
 #index-cards img{
     margin: 0 auto;
@@ -181,6 +184,30 @@ h1 {
     width: 100%;
 }
 
+section span{
+    color: var(--green-color);
+    font-weight: 700;
+    font-size: 1.2rem;
+}
+.index-button-styler{
+    text-align: center;
+    padding-top: 10px;
+    padding-bottom: 20px;
+}
+
+.index-button-styler a{
+    padding: 10px;
+    margin: 0 auto;
+    text-align: center;
+    background-color: var(--blue-color);
+    color: var(--white-text-color);
+    text-decoration: none;
+    border-radius: 10px;
+}
+.index-button-styler a:hover{
+    background-color: var(--green-color);
+}
+
 
 
 /* Footer */
@@ -193,6 +220,7 @@ footer {
     padding: 20px;
     background-color: var(--green-color);
     color: #fff;
+    margin-top: 50px;
 }
 
 footer div {
@@ -211,4 +239,10 @@ footer img {
 
 .contact>* {
     padding-bottom: 10px;
+}
+
+.social img:hover{
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 3px;
+    border-radius: 4px;
 }
