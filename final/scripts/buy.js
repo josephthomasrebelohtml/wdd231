@@ -1,6 +1,6 @@
 import { displayCurrentYear } from "./year.mjs";
 import { setDialogButtons } from "./dialogs.mjs";
-import { displayBuyWelcome } from "./local-storage.mjs";
+import { displayBuyWelcome,setOrdersSent } from "./local-storage.mjs";
 
 const adventurerOpenDialogId = 'adventurer-button';
 const adventurerCloseDialogId = 'adventurer-close';
@@ -19,6 +19,11 @@ const diamondCloseDialogId = 'diamond-close';
 const diamondDialogId = 'diamond-dialog';
 
 const welcomeId = 'buy-welcome';
+
+const form = document.querySelector('form');
+form.addEventListener('submit', () => {
+    setOrdersSent();
+});
 
 setDialogButtons(adventurerOpenDialogId, adventurerCloseDialogId, adventurerDialogId);
 setDialogButtons(comfortOpenDialogId, comfortCloseDialogId, comfortDialogId);
