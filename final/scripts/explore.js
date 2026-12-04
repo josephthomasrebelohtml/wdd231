@@ -25,11 +25,15 @@ setButtonFunctions(subFilterOneId, subFilterTwoId, subFilterThreeId, 'places', d
 foodsFilter.addEventListener('click', () => {
     displayFoodCards(data.foods, cardsId);
     setButtonFunctions(subFilterOneId, subFilterTwoId, subFilterThreeId, 'foods', data.foods, cardsId, buttonsId);
+    document.querySelector(`#${cardsId}`).classList.add('explore-foods');
+    document.querySelector(`#${cardsId}`).classList.remove('explore-places');
 })
 
 placesFilter.addEventListener('click', () => {
     displayExplorePlaces(data.places, cardsId);
     setButtonFunctions(subFilterOneId, subFilterTwoId, subFilterThreeId, 'places', data.places, cardsId, buttonsId);
+    document.querySelector(`#${cardsId}`).classList.add('explore-places');
+    document.querySelector(`#${cardsId}`).classList.remove('explore-foods');
 })
 
 

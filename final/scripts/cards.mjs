@@ -94,6 +94,7 @@ function createFoodCard(data) {
     card.appendChild(photo);
 
     const state = document.createElement('p');
+    state.setAttribute('class', 'food-state');
     state.innerHTML = `<span>From: </span>${data.state}`
     card.appendChild(state);
 
@@ -121,6 +122,7 @@ function createPlaceCard(data) {
     card.appendChild(photo);
 
     const state = document.createElement('p');
+    state.setAttribute('class', 'place-state');
     state.innerHTML = `<span>State: </span>${data.state}`
     card.appendChild(state);
 
@@ -138,18 +140,15 @@ function createExploreButtons(buttonsId) {
     const buttonAll = document.createElement('button');
     buttonAll.setAttribute('type', 'button');
     buttonAll.setAttribute('id', 'sub-filter-one');
-    buttonAll.setAttribute('class', 'sub-filter-option');
     buttonsDiv.appendChild(buttonAll);
 
     const buttonSubOne = document.createElement('button');
     buttonSubOne.setAttribute('type', 'button');
     buttonSubOne.setAttribute('id', 'sub-filter-two');
-    buttonSubOne.setAttribute('class', 'sub-filter-option');
     buttonsDiv.appendChild(buttonSubOne);
 
     const buttonSubTwo = document.createElement('button');
     buttonSubTwo.setAttribute('type', 'button');
     buttonSubTwo.setAttribute('id', 'sub-filter-three');
-    buttonSubTwo.setAttribute('class', 'sub-filter-option');
     buttonsDiv.appendChild(buttonSubTwo);
 }

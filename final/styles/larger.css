@@ -38,12 +38,12 @@
         margin: 0 auto;
     }
 
-    .index-hero{
+    .index-hero {
         display: block;
         width: 70%;
     }
 
-    .index-call{
+    .index-call {
         width: 80%;
     }
 
@@ -56,5 +56,15 @@
         grid-template-columns: 1fr 1fr 1fr;
         place-items: center;
     }
-    
+
+    /* Explore */
+
+    .explore-sub-filters {
+        text-align: left;
+    }
+
+    .explore-places{
+        grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    }
+
 }
