@@ -87,7 +87,7 @@ function createFoodCard(data) {
 
     const photo = document.createElement('img');
     photo.src = `images/${data.image}`;
-    photo.alt = `photo of ${data.name} in ${data.state}`;
+    photo.alt = `${data.name} from ${data.state}`;
     photo.loading = 'lazy';
     photo.width = '275';
     photo.height = '183';
@@ -115,7 +115,7 @@ function createPlaceCard(data) {
 
     const photo = document.createElement('img');
     photo.src = `images/${data.image}`;
-    photo.alt = `photo of ${data.name} in ${data.state}`;
+    photo.alt = `${data.name} in ${data.state}`;
     photo.loading = 'lazy';
     photo.width = '275';
     photo.height = '183';
