@@ -47,3 +47,4 @@ goldDialogClose.addEventListener('click', () => {
 
 
 setTimestampValue("timestamp");
+

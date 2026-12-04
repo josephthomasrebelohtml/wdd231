@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buy | ViajaWeb Travel Agency</title>
+    <meta name="description"
+        content="Buy page for the ViajaWeb website, including a form to add the customer's contact information, options to select travel packages and see the details of each.">
+    <meta name="author" content="Joseph Thomas Rebelo La Rocque da Silva">
+
+    <meta property="og:title" content="ViajaWeb Travel Agency | Buy">
+    <meta property="og:description"
+        content="Buy page for the ViajaWeb website, including a form to add the customer's contact information, options to select travel packages and see the details of each.">
+    <meta property="og:image" content="https://josephthomasrebelohtml.github.io/wdd231/final/images/share-logo.webp">
+    <meta property="og:url" content="https://josephthomasrebelohtml.github.io/wdd231/final/buy.html">
+
+
+    <!-- Style Sheets -->
+    <link rel="stylesheet" href="styles/normalize.css">
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/larger.css">
+
+    <!-- Scripts -->
+    <script src="scripts/navigation.js" defer></script>
+    <script type="module" src="scripts/buy.js"></script>
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Merriweather+Sans:ital,wght@0,300..800;1,300..800&family=Roboto+Slab:wght@100..900&display=swap"
+        rel="stylesheet">
+    <link rel="icon" href="images/favicon.ico">
+
+</head>
+
+<body>
+    <header>
+        <a href="index.html"><img src="images/logo.webp" alt="logo for ViajaWeb Travel Agency" width="125"
+                height="125"></a>
+        <button id="ham-btn" class="hamburger" aria-label="hamburger button"></button>
+        <nav id="nav-bar" class="navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="explore.html">Explore</a></li>
+                <li><a class="current" href="#" aria-current="page">Buy</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main class="buy-main">
+
+        <h1 class="roboto text-center">Buy</h1>
+        <p id="buy-welcome" class="roboto text-center">Welcome!</p>
+
+        <div class="buy-content">
+            <div class="buy-form">
+                <h2 class="roboto text-center">Order Your Travel Package</h2>
+                <p class="text-center buy-required">* is Required</p>
+                <form action="order.html" method="get" class="buy-form-options">
+                    <div>
+                        <label for="firstName">First Name*</label>
+                        <input type="text" name="firstName" id="firstName" required autocomplete="given-name"
+                            title="Enter your First Name">
+                    </div>
+
+                    <div>
+                        <label for="lastName">Last Name*</label>
+                        <input type="text" name="lastName" id="lastName" required autocomplete="family-name"
+                            title="Enter your last name">
+                    </div>
+
+                    <div>
+                        <label for="email">Email*</label>
+                        <input name="email" id="email" type="email" required autocomplete="email"
+                            title="Enter your Email Address" placeholder="johndoe@gmail.com">
+                    </div>
+
+                    <div>
+                        <label for="phone">Phone*</label>
+                        <input type="tel" name="phone" id="phone" required title="Enter your Phone Number"
+                            autocomplete="tel">
+                    </div>
+
+                    <div class="buy-package-choice">
+                        <p>Travel Package Tier*</p>
+                        <label for="adventurer"><input type="radio" name="packageLevel" id="adventurer"
+                                value="adventurer" required> Adventurer Package</label>
+
+
+                        <label for="comfort"><input type="radio" name="packageLevel" id="comfort" value="comfort" required>
+                            Comfort Package</label>
+
+
+                        <label for="premium"><input type="radio" name="packageLevel" id="premium" value="premium" required>
+                            Premium Package</label>
+
+                        <label for="diamond"><input type="radio" name="packageLevel" id="diamond" value="diamond" required>
+                            Diamond Package</label>
+
+                    </div>
+
+                    <div>
+                        <label for="description">Travel Description*</label>
+                        <textarea name="description" id="description" title="Enter the description of your travel"
+                            rows="4" cols="23" required></textarea>
+                    </div>
+
+                    <div><button type="submit">Buy Your Vacation Package Now!</button></div>
+
+
+
+                </form>
+            </div>
+
+            <div class="buy-packages">
+                <h2 class="roboto text-center">Travel Package Tiers</h2>
+                <section class="buy-package-card adventurer">
+                    <h3>Adventurer Package</h3>
+                    <button id="adventurer-button">Learn More !</button>
+                </section>
+                <section class="buy-package-card comfort">
+                    <h3>Comfort Package</h3>
+                    <button id="comfort-button">Learn More !</button>
+                </section>
+                <section class="buy-package-card premium">
+                    <h3>Premium Package</h3>
+                    <button id="premium-button">Learn More !</button>
+                </section>
+                <section class="buy-package-card diamond">
+                    <h3>Diamond Package</h3>
+                    <button id="diamond-button">Learn More !</button>
+                </section>
+            </div>
+        </div>
+
+        <dialog id="adventurer-dialog">
+            <h4>Adventurer Package</h4>
+            <button id="adventurer-close">❌</button>
+            <span>Benefits Include:</span>
+            <ul>
+                <li>Buy Your Plane Tickets.</li>
+                <li>Pick You up at the Airport.</li>
+                <li>1 Day Hotel Stay Included.</li>
+            </ul>
+            <p>COST: $79.99 + Tickets Price</p>
+        </dialog>
+
+        <dialog id="comfort-dialog">
+            <h4>Comfort Package</h4>
+            <button id="comfort-close">❌</button>
+            <span>Benefits Include:</span>
+            <ul>
+                <li>Buy Your Plane Tickets.</li>
+                <li>Pick You up at the Airport.</li>
+                <li>Lunch in a Different Restaurant Every Day Included.</li>
+                <li>4 Day Hotel Stay Included.</li>
+            </ul>
+            <p>COST: $199.99 + Tickets Price</p>
+        </dialog>
+
+        <dialog id="premium-dialog">
+            <h4>Premium Package</h4>
+            <button id="premium-close">❌</button>
+            <span>Benefits Include:</span>
+            <ul>
+                <li>Buy Your Plane Tickets.</li>
+                <li>Pick You up at the Airport.</li>
+                <li>4 Hour Guided Tour through the City Every Week.</li>
+                <li>Lunch and Dinner in Different Restaurants Every Day Included.</li>
+                <li>2 Week Hotel Stay Included.</li>
+            </ul>
+            <p>COST: $699.99 + Tickets Price</p>
+        </dialog>
+
+        <dialog id="diamond-dialog">
+            <h4>Diamond Package</h4>
+            <button id="diamond-close">❌</button>
+            <span>Benefits Include:</span>
+            <ul>
+                <li>Buy Your Plane Tickets.</li>
+                <li>Your Own Personal Chauffeur to Drive You.</li>
+                <li>Your Own Personal Translator will Facilitate Communication.</li>
+                <li>Your Choice of Guided Tour or Paid Visit Every Day.</li>
+                <li>Premium Lunch and Dinner in The Best Restaurants Every Day Included.</li>
+                <li>4 Week Hotel Stay Included.</li>
+            </ul>
+            <p>COST: $2599.99 + Tickets Price</p>
+        </dialog>
+    </main>
+    <footer>
+
+        <div class="contact">
+            <h2>ViajaWeb Travel Agency</h2>
+            <p>Av. Prof. Francisco Morato, 2718 - Butantã, São Paulo - SP, 05512-300, Brazil</p>
+            <p>info@viajaweb.org</p>
+            <p>+55 11 38213950</p>
+        </div>
+
+        <div class="social">
+            <a href="https://facebook.com" target="https://facebook.com"><img src="images/facebook.svg" alt="Facebook"
+                    width="50" height="50" loading="lazy"></a>
+            <a href="https://github.com/josephthomasrebelohtml/wdd231"
+                target="https://github.com/josephthomasrebelohtml/wdd231"><img src="images/github.svg" alt="Github"
+                    width="50" height="50" loading="lazy"></a>
+            <a href="https://instagram.com" target="https://instagram.com"><img src="images/instagram.svg"
+                    alt="Instagram" width="50" height="50" loading="lazy"></a>
+        </div>
+
+        <div class="footer-copyright">
+            <p>©️<span id="currentYear"></span>🐦‍⬛ Joseph Thomas Rebelo La Rocque da Silva 🐦‍⬛ WDD 231</p>
+            <a href="references.html">References</a>
+            <a href="">Video</a>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>
