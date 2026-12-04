@@ -585,3 +585,43 @@ dialog p {
     color: var(--green-color);
     font-weight: 800;
 }
+
+/* Order Website */
+
+/* Order Main */
+
+#orders{
+    margin-bottom: 30px;
+}
+
+.order-main div{
+    padding: 20px 2px;
+    display: grid;
+    gap: 5px;
+}
+
+.order-main div h3{
+    background-color: var(--blue-color);
+    padding: 10px;
+    color: var(--white-text-color);
+    width: 90%;
+    max-width: 500px;
+    border-radius: 10px;
+}
+.order-main div p{
+    color: var(--green-color);
+    font-size: 1.5rem;
+}
+
+.order-main div span{
+    color: black;
+    padding-left: 2px;
+    text-transform: capitalize;
+}
+
+.order-thanks{
+    padding-top: 10px;
+    padding-bottom: clamp(130px,20vw,2000px);
+    font-size: 1.5rem;
+}
+
